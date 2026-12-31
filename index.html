@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Web - Designs for small shops</title>
+<meta name="description" content="Nova Web makes posters, menu cards, QR codes, video ads and simple websites for businesses. See a free sample first.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;600&display=swap">
+<style>
+:root{--card:#ffffff;--ink:#2b1b4a;--purple:#5b2bb5;--orange:#ff6b35;--mute:#6d6385;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;background:radial-gradient(circle at 10% 5%,#ffd9a8 0,transparent 35%),radial-gradient(circle at 92% 30%,#e3ccff 0,transparent 38%),radial-gradient(circle at 15% 85%,#bfeee6 0,transparent 35%),#fff8ef;background-attachment:fixed}
+main{max-width:760px;margin:0 auto;padding:16px}
+section{padding:32px 24px;margin:0 0 20px;background:var(--card);border-radius:24px;box-shadow:0 12px 32px rgba(91,43,181,.12)}
+h1,h2{font-family:Lobster,cursive;font-weight:400;line-height:1.25;margin:0 0 14px;color:var(--purple)}
+h1{font-size:clamp(46px,12vw,76px)}
+h2{font-size:32px}
+p{margin:0 0 12px}
+a{color:var(--purple);font-weight:600}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<style>
+.hero{text-align:center}
+.mark{width:92px;height:92px;margin:0 auto 14px;border-radius:28px;display:grid;place-items:center;font:34px Lobster,cursive;color:#fff;background:linear-gradient(135deg,var(--purple),var(--orange));transform:rotate(-6deg)}
+.btn{display:inline-block;margin:8px 6px 0;padding:13px 24px;border:2px solid var(--purple);border-radius:999px;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.fill{background:linear-gradient(135deg,var(--purple),var(--orange));border-color:transparent;color:#fff}
+#clock circle:first-child{fill:#fff;stroke:var(--purple)}
+</style>
+<nav aria-label="Page menu" style="position:sticky;top:8px;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-bottom:12px;padding:10px 16px;border-radius:999px;background:#fff;box-shadow:0 6px 20px rgba(91,43,181,.18);font-size:14px">
+  <a href="#prices">Prices</a>
+  <a href="#faq">Questions</a>
+  <a href="https://www.instagram.com/nova.web2026/">Order</a>
+</nav>
+<section class="hero">
+  <div class="mark">NW</div>
+  <h1>Nova Web</h1>
+  <p>Posters, menu cards, QR codes, video ads and simple websites for small businesses.</p>
+  <p style="color:var(--mute)">See a sample first, then decide.</p>
+  <a class="btn fill" href="https://www.instagram.com/nova.web2026/">Message on Instagram</a>
+  <a class="btn" href="#prices">See prices</a>
+  <p style="margin:18px 0 0;font-size:14px;color:var(--mute)">Posters from ₹80 · One-page website ₹160</p>
+</section>
+
+<style>
+.poster{outline:1.5px solid currentColor;outline-offset:-10px;box-shadow:0 10px 24px rgba(43,27,74,.18)}
+</style>
+
+<style>
+ul.prices{list-style:none;margin:0;padding:0}
+ul.prices li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px;margin-bottom:8px;border-radius:14px;background:#f6f0ff}
+ul.prices li:nth-child(even){background:#fff1e8}
+ul.prices b{background:var(--purple);color:#fff;font-weight:600;white-space:nowrap;padding:3px 14px;border-radius:999px}
+</style>
+<style>
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.samples figure{margin:0;text-align:center;font-size:14px;color:var(--mute)}
+.poster{aspect-ratio:4/5;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;margin-bottom:8px;line-height:1.3}
+.poster strong{font:400 30px Lobster,cursive}
+.poster em{font:400 26px Lobster,cursive;width:70px;height:70px;display:grid;place-items:center;border:2px solid currentColor;border-radius:50%}
+</style>
+<section>
+  <h2>Sample designs</h2>
+  <div class="samples">
+    <figure><div class="poster" style="background:linear-gradient(160deg,#8c1c3c,#4a0c24);color:#ffe3a3"><em aria-hidden="true">MM</em><strong>Meera Mehndi</strong><span>Bridal and festive henna<br>Book your date early</span></div><figcaption>Poster</figcaption></figure>
+    <figure><div class="poster" style="background:linear-gradient(160deg,#ffe0e6,#ff9aae);color:#6b0f25"><em aria-hidden="true">SC</em><strong>Strawberry Cream</strong><span>Fresh and light<br>Order your cake today</span></div><figcaption>Shop advertisement</figcaption></figure>
+    <figure><div class="poster" style="background:linear-gradient(160deg,#fffdf5,#e8dfc8);color:#1f4a37"><em aria-hidden="true">SW</em><strong>Sweet Crumb</strong><span>Cakes · Pastries<br>Order in the app</span></div><figcaption>App screen</figcaption></figure>
+  </div>
+  <p style="margin-top:12px;font-size:14px;color:var(--mute)">Sample designs for made-up shops.</p>
+</section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.why div{padding:16px;border-radius:16px;background:#f6f0ff}
+.why div:nth-child(even){background:#fff1e8}
+.why b{display:block;margin-bottom:4px}
+.hero h1{background:linear-gradient(120deg,#5b2bb5,#ff6b35);-webkit-background-clip:text;background-clip:text;color:transparent}
+.poster,.why div{transition:transform .25s}
+.poster:hover,.why div:hover{transform:translateY(-6px)}
+section{scroll-margin-top:70px}
+@media (prefers-reduced-motion:reduce){.poster,.why div{transition:none}.poster:hover,.why div:hover{transform:none}}
+</style>
+<section>
+  <h2>Why choose Nova Web</h2>
+  <div class="why">
+    <div><b>Sample first</b>See a sample before you decide.</div>
+    <div><b>Price agreed first</b>We agree on the price before work begins.</div>
+    <div><b>Made for your shop</b>Your name, your colours, your items.</div>
+    <div><b>Fully online</b>Order from anywhere. No visit needed.</div>
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Design prices</h2>
+  <ul class="prices">
+    <li><span>Poster</span><b>₹80</b></li>
+    <li><span>Stylish QR code</span><b>₹50</b></li>
+    <li><span>Menu or price card</span><b>₹100</b></li>
+    <li><span>Video advertisement</span><b>₹150</b></li>
+    <li><span>One-page website</span><b>₹160</b></li>
+    <li><span>Simple app demo</span><b>₹190</b></li>
+    <li><span>Video ad + website + app demo</span><b>₹250</b></li>
+    <li id="ny"><span>New Year offer: poster + QR code + menu card (DM "OFFER" before 10 Jan 2027)</span><b>₹199</b></li>
+  </ul>
+  <script>if(new Date()>=new Date(2027,0,10))document.getElementById('ny').remove()</script>
+  <p style="margin-top:16px;color:var(--mute)">The price can be discussed before work begins. A domain or paid hosting costs extra.</p>
+</section>
+
+<section>
+  <h2>Live web app</h2>
+  <p><strong>Gifbo</strong>, a gift box web app. <a href="https://aswinkumar2007.github.io/gifbo/">Try the live demo</a></p>
+  <p>More sample designs are on <a href="https://www.instagram.com/nova.web2026/">@nova.web2026</a>.</p>
+</section>
+
+<style>
+ol{padding-left:22px;margin:0}
+</style>
+<section>
+  <h2>How it works</h2>
+  <ol>
+    <li>Send your shop name and what you need.</li>
+    <li>See a sample.</li>
+    <li>Agree on the price.</li>
+    <li>Get your final design.</li>
+  </ol>
+</section>
+
+<style>
+details{padding:12px 16px;margin-bottom:8px;border-radius:14px;background:#f6f0ff}
+summary{font-weight:600;cursor:pointer}
+details p{margin:8px 0 0}
+</style>
+<section>
+  <h2>Who it's for</h2>
+  <p><b>All kinds of businesses, big or small.</b></p>
+  <p>Bakers · Restaurants · Shops · Boutiques · Mehndi artists · Salons · Gyms · Tuition centres · Studios · Startups and more</p>
+  <p><b>Want a bulk order or partnership? We can talk about it.</b></p>
+</section>
+
+<section id="faq">
+  <h2>Common questions</h2>
+  <details><summary>Is the sample free?</summary><p>Yes. You see one free sample before you decide.</p></details>
+  <details><summary>Do I need to visit?</summary><p>No. Everything is done online.</p></details>
+  <details><summary>When will I get my design, and how do I pay?</summary><p>We agree on the delivery time and payment before work begins.</p></details>
+  <details><summary>Is a website domain included?</summary><p>No. A domain or paid hosting costs extra.</p></details>
+</section>
+
+<section>
+  <h2>About me</h2>
+  <p>I am Aswinkumar, a computer science student. I make designs and simple websites online for small businesses, wherever they are.</p>
+  <a class="btn fill" href="https://www.instagram.com/nova.web2026/" style="margin-left:0">Send a message</a>
+</section>
+
+</main>
+<style>
+#nwb-open{position:fixed;right:16px;bottom:16px;z-index:10;border:0;border-radius:999px;padding:14px 20px;font:600 15px Poppins,system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#5b2bb5,#ff6b35);box-shadow:0 8px 24px rgba(43,27,74,.3);cursor:pointer}
+#nwb{position:fixed;right:16px;bottom:76px;z-index:10;width:min(340px,calc(100vw - 32px));height:min(440px,calc(100vh - 100px));display:flex;flex-direction:column;background:#fff;border-radius:20px;box-shadow:0 16px 48px rgba(43,27,74,.28);overflow:hidden;font-size:14px}
+#nwb[hidden]{display:none}
+#nwb header{padding:12px 16px;background:#5b2bb5;color:#fff;font-weight:600}
+#nwb-log{flex:1;overflow-y:auto;padding:12px}
+#nwb-log p{margin:0 0 8px;padding:8px 12px;border-radius:14px;background:#f6f0ff;width:fit-content;max-width:90%;white-space:pre-line}
+#nwb-log p.me{margin-left:auto;background:#fff1e8}
+#nwb-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+#nwb-chips button{border:1px solid #5b2bb5;background:#fff;color:#5b2bb5;border-radius:999px;padding:4px 10px;font:inherit;cursor:pointer}
+#nwb form{display:flex;gap:8px;padding:10px;border-top:1px solid #eee}
+#nwb input{flex:1;min-width:0;border:1px solid #cfc5e6;border-radius:999px;padding:8px 14px;font:inherit}
+#nwb form button{border:0;border-radius:999px;background:#5b2bb5;color:#fff;padding:8px 14px;font:inherit;cursor:pointer}
+</style>
+<button id="nwb-open" type="button" aria-expanded="false" aria-controls="nwb">Ask me</button>
+<div id="nwb" role="dialog" aria-label="Nova Web chat helper" hidden>
+  <header>Nova Web helper (automatic replies)</header>
+  <div id="nwb-log" aria-live="polite"></div>
+  <div id="nwb-chips"><button type="button">Prices</button><button type="button">Offer</button><button type="button">How to order</button><button type="button">Samples</button></div>
+  <form><input aria-label="Your question" placeholder="Type your question" maxlength="200" autocomplete="off"><button>Send</button></form>
+</div>
+<script>
+(function(){
+  var box=document.getElementById('nwb'),open=document.getElementById('nwb-open'),log=document.getElementById('nwb-log'),form=box.querySelector('form'),inp=form.querySelector('input');
+  var offerOn=new Date()<new Date(2027,0,10);
+  var ig='Please message @nova.web2026 on Instagram.';
+  var rules=[
+    [/\b(hi|hii+|hello|hey|vanakkam)\b/,'Hello! Ask me about prices, offers, samples or how to order.'],
+    [/offer|new year|discount|combo/,(offerOn?'New Year offer: poster + QR code + menu card for ₹199. DM "OFFER" before 10 Jan 2027.\n':'')+'Video ad + website + app demo together: ₹250.'],
+    [/poster/,'A poster is ₹80.'],
+    [/\bqr\b/,'A stylish QR code is ₹50.'],
+    [/menu|price card/,'A menu or price card is ₹100.'],
+    [/video|\bads?\b|advert/,'A video advertisement is ₹150.'],
+    [/web ?site|web ?page/,'A one-page website is ₹160. A domain or paid hosting costs extra.'],
+    [/\bapp\b/,'A simple app demo is ₹190. You can try Gifbo, a live web app, on this page.'],
+    [/price|cost|rate|how much|charge/,'Poster ₹80\nQR code ₹50\nMenu card ₹100\nVideo ad ₹150\nOne-page website ₹160\nApp demo ₹190\nVideo ad + website + app demo ₹250'],
+    [/order|how|start|buy/,'1. Send your shop name and what you need.\n2. See a sample.\n3. Agree on the price.\n4. Get your final design.\n'+ig],
+    [/sample|example|previous|portfolio/,'See "Sample designs" on this page, and more on @nova.web2026 on Instagram.'],
+    [/contact|phone|number|instagram|call|whatsapp|talk/,ig],
+    [/pay|upi|advance|when|time|days|deliver/,'Payment and delivery time are agreed before work starts. '+ig]
+  ];
+  function say(t,me){var p=document.createElement('p');p.textContent=t;if(me)p.className='me';log.appendChild(p);log.scrollTop=log.scrollHeight}
+  function ask(q){
+    say(q,true);
+    var s=q.toLowerCase(),hit=rules.filter(function(r){return r[0].test(s)})[0];
+    say(hit?hit[1]:'Sorry, I do not know that. '+ig);
+  }
+  function show(v){box.hidden=!v;open.setAttribute('aria-expanded',v);if(v){if(!log.firstChild)say('Hi! I am the Nova Web helper. How can I help you?');inp.focus()}}
+  open.onclick=function(){show(box.hidden)};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')show(false)});
+  document.getElementById('nwb-chips').onclick=function(e){if(e.target.tagName==='BUTTON')ask(e.target.textContent)};
+  form.onsubmit=function(e){e.preventDefault();var q=inp.value.trim();if(q){ask(q);inp.value=''}};
+})();
+</script>
+</body>
+</html>
