@@ -43,7 +43,7 @@ a{color:var(--purple);font-weight:600}
   <p style="color:var(--mute)">See a sample first, then decide.</p>
   <a class="btn fill" href="https://www.instagram.com/nova.web2026/">Message on Instagram</a>
   <a class="btn" href="#prices">See prices</a>
-  <p style="margin:18px 0 0;font-size:14px;color:var(--mute)">Posters from ₹80 · One-page website ₹160</p>
+  <p style="margin:18px 0 0;font-size:14px;color:var(--mute)">Posters from ₹99 · One-page website ₹799</p>
 </section>
 
 <style>
@@ -97,13 +97,13 @@ section{scroll-margin-top:70px}
 <section id="prices">
   <h2>Design prices</h2>
   <ul class="prices">
-    <li><span>Poster</span><b>₹80</b></li>
+    <li><span>Poster</span><b>₹99</b></li>
+     <li><span>Poster + square post</span><b>₹149</b></li>
     <li><span>Stylish QR code</span><b>₹50</b></li>
     <li><span>Menu or price card</span><b>₹100</b></li>
     <li><span>Video advertisement</span><b>₹150</b></li>
-    <li><span>One-page website</span><b>₹160</b></li>
+    <li><span>One-page website</span><b>₹799</b></li>
     <li><span>Simple app demo</span><b>₹190</b></li>
-    <li><span>Video ad + website + app demo</span><b>₹250</b></li>
     <li id="ny"><span>New Year offer: poster + QR code + menu card (DM "OFFER" before 10 Jan 2027)</span><b>₹199</b></li>
   </ul>
   <script>if(new Date()>=new Date(2027,0,10))document.getElementById('ny').remove()</script>
@@ -184,14 +184,14 @@ details p{margin:8px 0 0}
   var ig='Please message @nova.web2026 on Instagram.';
   var rules=[
     [/\b(hi|hii+|hello|hey|vanakkam)\b/,'Hello! Ask me about prices, offers, samples or how to order.'],
-    [/offer|new year|discount|combo/,(offerOn?'New Year offer: poster + QR code + menu card for ₹199. DM "OFFER" before 10 Jan 2027.\n':'')+'Video ad + website + app demo together: ₹250.'],
-    [/poster/,'A poster is ₹80.'],
+    [/offer|new year|discount|combo/,(offerOn?'New Year offer: poster + QR code + menu card for ₹199. DM "OFFER" before 10 Jan 2027.\n':'')+'A poster with a matching square post is ₹149.'],
+    [/poster/,'A poster is ₹99. A poster with a square post is ₹149.'],
     [/\bqr\b/,'A stylish QR code is ₹50.'],
     [/menu|price card/,'A menu or price card is ₹100.'],
     [/video|\bads?\b|advert/,'A video advertisement is ₹150.'],
-    [/web ?site|web ?page/,'A one-page website is ₹160. A domain or paid hosting costs extra.'],
+    [/web ?site|web ?page/,'A one-page website is ₹799. A domain or paid hosting costs extra.'],
     [/\bapp\b/,'A simple app demo is ₹190. You can try Gifbo, a live web app, on this page.'],
-    [/price|cost|rate|how much|charge/,'Poster ₹80\nQR code ₹50\nMenu card ₹100\nVideo ad ₹150\nOne-page website ₹160\nApp demo ₹190\nVideo ad + website + app demo ₹250'],
+    [/price|cost|rate|how much|charge/,'Poster ₹99\nPoster + square post ₹149\nQR code ₹50\nMenu card ₹100\nVideo ad ₹150\nOne-page website ₹799\nApp demo ₹190'],
     [/order|how|start|buy/,'1. Send your shop name and what you need.\n2. See a sample.\n3. Agree on the price.\n4. Get your final design.\n'+ig],
     [/sample|example|previous|portfolio/,'See "Sample designs" on this page, and more on @nova.web2026 on Instagram.'],
     [/contact|phone|number|instagram|call|whatsapp|talk/,ig],
